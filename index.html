@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <h1>E-comm</h1>
+            <button id ="create">create product</button>
+        </nav>
+        <div class="products">
+            <!-- <div class="products_card">
+                <div class="img">
+                    <img src="data:image/jpeg;base64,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" alt="">
+                </div>
+                <div class="text">
+                    <h2> Name</h2>
+                    <p>Product Description</p>
+                    <p>price</p>
+                </div>
+                <div class="btns">
+                    <button id="edit">edit</button>
+                    <button id="delete">delete</button>
+                </div>
+            </div> -->
+        </div>
+        <div class="form">
+            <div class="top">
+              <div></div>
+                <h1 id="close">X</h1>
+            </div>
+       
+        <form>
+            <h1>create product</h1>
+            <input id="name" type="text" placeholder="product name" >
+            <input id="description" type="text" placeholder="product description">
+            <input id="price" type="number" placeholder="product price">
+            <input id="image" type="url" placeholder="product image url">
+            <button type="submit">create </button>
+        </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
